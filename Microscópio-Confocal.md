@@ -1,0 +1,6 @@
+A Microscopia confocal é uma técnica de imagem desenvolvida por Marvin Minsky, em 1955. Esta técnica é um grande avanço na microscopia.
+A microscopia confocal oferece várias vantagens com relação aos microscópios de campo amplo convencionais. Ela possui a capacidade de controlar profundidade de campo, reduzindo a informação periférica ao plano focal, aumentando o contraste e, consequentemente, a qualidade da imagem. Além disso, possibilita uma maior resolução em ambos os componentes axiais (lateral e vertical).
+
+O sistema óptico usado neste tipo de Microscópios é o mesmo que é aplicado nos Microscópios de Fluorescência. No entanto, nestes últimos, o campo é todo iluminado, enquanto que no Microscópio Confocal focaliza somente um ponto em determinada profundidade no espécimen.
+
+Entre as possíveis aplicações do Microscópio Confocal destaca-se a obtenção de imagens valiosas de amostras vivas e de informação computorizada tridimensional na pesquisa biológica, na análise química e de materiais, permitindo a localização tridimensional de estruturas e moléculas marcadas com fluorocromos.
