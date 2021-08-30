@@ -1,0 +1,6 @@
+Os saguis são primatas não humanos encontrados no Nordeste brasileiro, tem por característica serem animais que permanecem sobre constante comunicação dentro do seu grupo.
+
+O presente projeto visa desenvolver um protocolo de condicionamento operante em saguis, no qual eles devem ter determinados comportamentos ao ouvir determinados sons. Para isso utiliza-se um instrumento chamado caixa de condicionamento operante, ou caixa de Skinner.
+
+Na primeira etapa, de habituação, o animal recebe recompensa sempre que tocar nas barras apresentadas na caixa. Após isso, as barras são apresentadas simultaneamente e são dados estímulos sonoros, cada um correspondente à uma barra específica, o animal ouvira um ruído X e deverá tocar na barra direita, ao ouvir o ruído Y deverá tocar na barra esquerda. A recompensa só será dada caso o animal faça a escolha certa.
+O mesmo estímulo sonoro é repetido sequencialmente até que o animal acerte 60% das vezes. Após isso, ele passa para a próxima etapa, em que os estímulos sonoros são apresentados de maneira aleatória e não repetitiva. 
